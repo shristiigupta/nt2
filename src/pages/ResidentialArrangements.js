@@ -1,3 +1,4 @@
+
 import React, { useEffect } from "react";
 import "./ResidentialArrangements.css";
 import { incrementVisit } from "./visitTracker";
@@ -28,16 +29,60 @@ function ResidentialArrangements() {
 
 
             <div className="button-row">
-                <span className="label">Accommodation Options: </span>
+                <span className="label">Nearby Accommodation Options: </span>
                 <button
                     onClick={() => {
                         window.open(
-                            "https://www.google.com/maps/search/Hotels/@28.659551,77.3555571,17z/data=!3m1!4b1!4m7!2m6!3m5!2sSantulan+Holistic+Solutions+and+Neurotherapy+Center!3s0x5a0af2e9444593f:0xef13883481b28168!4m2!1d77.358132!2d28.659551?entry=ttu&g_ep=EgoyMDI1MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+                            "https://www.google.com/maps/search/Hotels/@28.6540037,77.3439707,14.24z/data=!4m7!2m6!3m5!2sSantulan+Holistic+Solutions+and+Neurotherapy+Center!3s0x5a0af2e9444593f:0xef13883481b28168!4m2!1d77.358132!2d28.659551?entry=ttu&g_ep=EgoyMDI2MTIxMy4wIKXMDSoASAFQAw%3D%3D",
                             "_blank"
                         );
                     }}
                 >
-                    Nearby Hotels & Lodges
+                    Hotels
+                </button>
+
+                <button
+                    onClick={() => {
+                        window.open(
+                            "https://www.google.com/maps/search/PGs/@28.6599895,77.3540476,15.97z/data=!4m7!2m6!3m5!2sSantulan+Holistic+Solutions+and+Neurotherapy+Center!3s0x5a0af2e9444593f:0xef13883481b28168!4m2!1d77.358132!2d28.659551?entry=ttu&g_ep=EgoyMDI2MTIxMy4wIKXMDSoASAFQAw%3D%3D",
+                            "_blank"
+                        );
+                    }}
+                >
+                    PG
+                </button>
+
+                <button
+                    onClick={() => {
+                        window.open(
+                            "https://www.google.com/maps/search/Dharamshalas/@28.6594761,77.2757304,12z/data=!3m1!4b1!4m7!2m6!3m5!2sSantulan+Holistic+Solutions+and+Neurotherapy+Center!3s0x5a0af2e9444593f:0xef13883481b28168!4m2!1d77.358132!2d28.659551?entry=ttu&g_ep=EgoyMDI2MTIxMy4wIKXMDSoASAFQAw%3D%3D",
+                            "_blank"
+                        );
+                    }}
+                >
+                    Dharamshalas
+                </button>
+
+                <button
+                    onClick={() => {
+                        window.open(
+                            "https://www.google.com/maps/search/Home+Stay/@28.6637625,77.3169925,14z/data=!3m1!4b1!4m7!2m6!3m5!2sSantulan+Holistic+Solutions+and+Neurotherapy+Center!3s0x5a0af2e9444593f:0xef13883481b28168!4m2!1d77.358132!2d28.659551?entry=ttu&g_ep=EgoyMDI2MTIxMy4wIKXMDSoASAFQAw%3D%3D",
+                            "_blank"
+                        );
+                    }}
+                >
+                    Home Stay
+                </button>
+
+                <button
+                    onClick={() => {
+                        window.open(
+                            "https://www.google.com/maps/search/Dormitory/@28.6623722,77.3502921,15.26z/data=!4m7!2m6!3m5!2sSantulan+Holistic+Solutions+and+Neurotherapy+Center!3s0x5a0af2e9444593f:0xef13883481b28168!4m2!1d77.358132!2d28.659551?entry=ttu&g_ep=EgoyMDI2MTIxMy4wIKXMDSoASAFQAw%3D%3D",
+                            "_blank"
+                        );
+                    }}
+                >
+                    Dormitory
                 </button>
 
 
@@ -61,7 +106,7 @@ function ResidentialArrangements() {
             </div>
 
             <div className="button-row">
-                <span className="label">Food Services:</span>
+                <span className="label">Nearby Food Services:</span>
                 <button
                     onClick={() => {
                         window.open(
@@ -70,7 +115,7 @@ function ResidentialArrangements() {
                         );
                     }}
                 >
-                    Nearby Tiffin / Food Services
+                    Tiffin / Food Services
                 </button>
 
                 <button
