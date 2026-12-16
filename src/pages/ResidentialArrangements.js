@@ -29,7 +29,7 @@ function ResidentialArrangements() {
 
 
             <div className="button-row">
-                <span className="label">Nearby Accommodation Options: </span>
+                <span className="label">Nearby Accommodations: </span>
                 <button
                     onClick={() => {
                         window.open(
