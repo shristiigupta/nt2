@@ -1,16 +1,19 @@
+
 /* =========================================
    STAY, FOOD & TRAVEL HELP
    Santulan Holistic Solutions
-   Green + Cream + Yellow theme
-===================================a====== */
+   Compact Green + Cream + Yellow Theme
+========================================= */
 
 .residential-page {
-  width: min(100% - 32px, 1000px);
-  margin: 38px auto 55px;
+  width: 90%;
+  max-width: 950px;
+  margin: 28px auto 40px;
+  padding: 0 12px;
   color: #263b32;
   font-family: "Segoe UI", Arial, sans-serif;
-  font-size: 16px;
-  line-height: 1.65;
+  font-size: 15px;
+  line-height: 1.55;
   box-sizing: border-box;
 }
 
@@ -20,14 +23,16 @@
   box-sizing: border-box;
 }
 
+/* Main Heading */
+
 .residential-header {
   text-align: center;
-  margin-bottom: 26px;
+  margin-bottom: 18px;
 }
 
 .residential-header h1 {
   color: #075b43;
-  font-size: clamp(2rem, 5vw, 2.8rem);
+  font-size: 2.25rem;
   line-height: 1.2;
   margin: 0;
   font-weight: 750;
@@ -36,277 +41,353 @@
 .residential-header h1::after {
   content: "";
   display: block;
-  width: 105px;
-  height: 4px;
-  margin: 13px auto 12px;
-  border-radius: 10px;
+  width: 85px;
+  height: 3px;
+  margin: 9px auto;
+  border-radius: 4px;
   background: #f5c928;
 }
 
 .residential-subtitle {
   display: inline-block;
   margin: 0;
-  padding: 5px 22px;
-  border-radius: 8px;
+  padding: 4px 17px;
+  border-radius: 7px;
   background: #e7efd9;
   color: #075b43;
-  font-size: 1.25rem;
+  font-size: 1.1rem;
   font-weight: 700;
 }
 
-.helpful-tip {
-  display: flex;
-  align-items: center;
-  gap: 17px;
-  margin: 25px 0 20px;
-  padding: 18px 22px;
-  background: #fff0a6;
-  border: 1px solid #e6bd27;
-  border-left: 6px solid #e4b91d;
-  border-radius: 12px;
-  box-shadow: 0 3px 10px rgba(69, 62, 20, 0.07);
+/* Disclaimer Note - Top */
+
+.disclaimer-note {
+  margin: 0 0 17px;
+  padding: 12px 16px;
+  border: 1px solid #e6bd83;
+  border-left: 4px solid #c96b37;
+  border-radius: 9px;
+  background: #fff1df;
 }
 
-.tip-icon {
-  flex: 0 0 44px;
-  width: 44px;
-  height: 44px;
-  display: grid;
-  place-items: center;
-  border: 2px solid #806300;
-  border-radius: 50%;
-  color: #654f00;
-  font-size: 27px;
-  font-weight: 800;
-}
-
-.helpful-tip h2 {
+.disclaimer-note h2 {
   margin: 0 0 3px;
-  color: #4e410b;
-  font-size: 1.15rem;
+  color: #a84624;
+  font-size: 1rem;
 }
 
-.helpful-tip p {
+.disclaimer-note p {
   margin: 0;
-  color: #38331c;
+  color: #493a30;
+  font-size: 0.9rem;
 }
+
+/* Introduction */
 
 .intro-text {
-  margin: 20px 4px 22px;
+  margin: 14px 3px 17px;
   color: #3f4943;
-  font-size: 1.03rem;
+  font-size: 0.95rem;
 }
+
+/* Service Cards */
 
 .service-list {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 15px;
 }
 
 .service-card {
   overflow: hidden;
   background: #fffef8;
   border: 1px solid #d5dfc5;
-  border-radius: 13px;
-  box-shadow: 0 3px 12px rgba(27, 67, 48, 0.07);
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(27, 67, 48, 0.06);
 }
+
+/* Card Heading */
 
 .service-card-heading {
   display: flex;
   align-items: center;
-  gap: 11px;
-  min-height: 57px;
-  padding: 12px 20px;
+  gap: 9px;
+  min-height: 47px;
+  padding: 9px 16px;
   background: #086044;
   color: #fff;
 }
 
 .service-number {
   flex: 0 0 auto;
-  font-size: 1.25rem;
+  font-size: 1.05rem;
   font-weight: 800;
 }
 
 .service-card-heading h2 {
   margin: 0;
   color: #fff;
-  font-size: 1.18rem;
-  line-height: 1.35;
+  font-size: 1.05rem;
+  line-height: 1.3;
   font-weight: 700;
 }
 
+/* Card Content */
+
 .service-card-content {
-  padding: 15px 20px 19px;
+  padding: 11px 16px 14px;
 }
 
 .service-card-content > p {
-  margin: 0 0 13px;
+  margin: 0 0 10px;
   color: #3c463f;
+  font-size: 0.92rem;
 }
+
+/* Buttons Container */
 
 .service-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 8px;
 }
+
+/* Yellow Buttons */
 
 .residential-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  min-height: 43px;
-  padding: 9px 17px;
+  gap: 6px;
+  min-height: 36px;
+  padding: 7px 13px;
   border: 1px solid #e2b91d;
-  border-radius: 8px;
+  border-radius: 7px;
   background: #ffdf59;
   color: #29260f;
-  font-size: 0.96rem;
-  font-weight: 650;
+  font-size: 0.88rem;
+  font-weight: 600;
   text-align: center;
   text-decoration: none;
-  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  transition: background-color 0.2s ease,
+              transform 0.2s ease;
 }
 
 .residential-link:hover {
   background: #ffd32e;
   color: #1f2e24;
   transform: translateY(-1px);
-  box-shadow: 0 3px 8px rgba(100, 78, 0, 0.14);
 }
 
 .residential-link:focus-visible {
-  outline: 3px solid #075b43;
-  outline-offset: 3px;
+  outline: 2px solid #075b43;
+  outline-offset: 2px;
 }
 
 .external-mark {
-  font-size: 1.05rem;
+  font-size: 0.95rem;
   line-height: 1;
 }
 
-.disclaimer-note {
-  margin-top: 25px;
-  padding: 17px 20px;
-  border: 1px solid #e6bd83;
-  border-left: 5px solid #c96b37;
-  border-radius: 11px;
-  background: #fff1df;
+/* Helpful Tip - Bottom */
+
+.helpful-tip {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin: 19px 0 12px;
+  padding: 13px 17px;
+  background: #fff0a6;
+  border: 1px solid #e6bd27;
+  border-left: 5px solid #e4b91d;
+  border-radius: 9px;
+  box-shadow: 0 2px 8px rgba(69, 62, 20, 0.06);
 }
 
-.disclaimer-note h2 {
-  margin: 0 0 5px;
-  color: #a84624;
-  font-size: 1.08rem;
+.tip-icon {
+  flex: 0 0 36px;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: 2px solid #806300;
+  border-radius: 50%;
+  color: #654f00;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.helpful-tip h2 {
+  margin: 0 0 2px;
+  color: #4e410b;
+  font-size: 1rem;
+}
+
+.helpful-tip p {
+  margin: 0;
+  color: #38331c;
+  font-size: 0.9rem;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media screen and (max-width: 768px) {
+
+  .residential-page {
+    width: 94%;
+    margin-top: 24px;
+  }
+
+  .residential-header h1 {
+    font-size: 2rem;
+  }
+
+  .service-card-heading {
+    padding: 9px 14px;
+  }
+
+  .service-card-content {
+    padding: 10px 14px 12px;
+  }
+
+  .residential-link {
+    flex: 1 1 150px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media screen and (max-width: 480px) {
+
+  .residential-page {
+    width: 100%;
+    margin: 18px auto 30px;
+    padding: 0 13px;
+    font-size: 14px;
+  }
+
+  .residential-header {
+    margin-bottom: 15px;
+  }
+
+  .residential-header h1 {
+    font-size: 1.7rem;
+  }
+
+  .residential-subtitle {
+    padding: 4px 12px;
+    font-size: 0.98rem;
+  }
+
+  /* Disclaimer */
+
+  .disclaimer-note {
+    padding: 10px 12px;
+    margin-bottom: 14px;
+  }
+
+  .disclaimer-note h2,
+  .helpful-tip h2 {
+    font-size: 0.95rem;
+  }
+
+  .disclaimer-note p,
+  .helpful-tip p,
+  .intro-text {
+    font-size: 0.84rem;
+  }
+
+  /* Introduction */
+
+  .intro-text {
+    margin: 12px 2px 15px;
+  }
+
+  /* Cards */
+
+  .service-list {
+    gap: 12px;
+  }
+
+  .service-card-heading {
+    min-height: 43px;
+    gap: 7px;
+    padding: 8px 11px;
+  }
+
+  .service-card-heading h2 {
+    font-size: 0.95rem;
+  }
+
+  .service-card-content {
+    padding: 10px 11px 12px;
+  }
+
+  .service-card-content > p {
+    font-size: 0.85rem;
+    margin-bottom: 9px;
+  }
+
+  /* Buttons */
+
+  .service-links {
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .residential-link {
+    width: 100%;
+    min-height: 35px;
+    flex: auto;
+    padding: 7px 11px;
+    font-size: 0.85rem;
+  }
+
+  /* Helpful Tip */
+
+  .helpful-tip {
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 15px;
+    padding: 11px 12px;
+  }
+
+  .tip-icon {
+    flex-basis: 31px;
+    width: 31px;
+    height: 31px;
+    font-size: 18px;
+  }
+}
+
+/* Reduced Motion Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .residential-link {
+    transition: none;
+  }
+}
+
+.disclaimer-note {
+  margin: 0 0 17px;
+  padding: 12px 16px;
+  border: 1px solid #e6bd83;
+  border-left: 4px solid #c96b37;
+  border-radius: 9px;
+  background: #fff1df;
 }
 
 .disclaimer-note p {
   margin: 0;
   color: #493a30;
+  font-size: 0.9rem;
 }
 
-/* Tablet */
-@media (max-width: 768px) {
-  .residential-page {
-    width: min(100% - 28px, 680px);
-    margin-top: 28px;
-  }
-
-  .service-card-heading {
-    padding: 12px 16px;
-  }
-
-  .service-card-content {
-    padding: 14px 16px 17px;
-  }
-
-  .residential-link {
-    flex: 1 1 175px;
-  }
-}
-
-/* Mobile */
-@media (max-width: 480px) {
-  .residential-page {
-    width: calc(100% - 28px);
-    margin: 22px auto 38px;
-    font-size: 15px;
-  }
-
-  .residential-header {
-    margin-bottom: 20px;
-  }
-
-  .residential-header h1 {
-    font-size: 1.85rem;
-  }
-
-  .residential-subtitle {
-    padding: 5px 13px;
-    font-size: 1.05rem;
-  }
-
-  .helpful-tip {
-    align-items: flex-start;
-    gap: 12px;
-    padding: 14px;
-  }
-
-  .tip-icon {
-    flex-basis: 36px;
-    width: 36px;
-    height: 36px;
-    font-size: 22px;
-  }
-
-  .helpful-tip h2 {
-    font-size: 1.05rem;
-  }
-
-  .intro-text {
-    font-size: 0.96rem;
-  }
-
-  .service-list {
-    gap: 15px;
-  }
-
-  .service-card-heading {
-    min-height: 54px;
-    gap: 8px;
-    padding: 11px 13px;
-  }
-
-  .service-card-heading h2 {
-    font-size: 1.02rem;
-  }
-
-  .service-card-content {
-    padding: 13px;
-  }
-
-  .service-links {
-    display: flex;
-    flex-direction: column;
-    gap: 9px;
-  }
-
-  .residential-link {
-    width: 100%;
-    min-height: 44px;
-    flex: auto;
-    padding: 10px 13px;
-    font-size: 0.94rem;
-  }
-
-  .disclaimer-note {
-    padding: 14px;
-  }
-}
-
-/* Respect reduced-motion settings */
-@media (prefers-reduced-motion: reduce) {
-  .residential-link {
-    transition: none;
-  }
+.note {
+  color: #b3261e;
+  font-weight: 700;
 }
