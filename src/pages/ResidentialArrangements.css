@@ -1,312 +1,175 @@
-/* =========================================
-   STAY, FOOD & TRAVEL HELP
-   Santulan Holistic Solutions
-   Green + Cream + Yellow theme
-===================================a====== */
+
+/* ===========================
+   RESIDENTIAL PAGE
+=========================== */
 
 .residential-page {
-  width: min(100% - 32px, 1000px);
-  margin: 38px auto 55px;
-  color: #263b32;
-  font-family: "Segoe UI", Arial, sans-serif;
-  font-size: 16px;
-  line-height: 1.65;
+  width: 90%;
+  max-width: 1200px;
+  margin: 35px auto;
+  padding: 0 15px;
   box-sizing: border-box;
+  line-height: 1.7;
+  font-family: "Segoe UI", sans-serif;
+  text-align: left;
+  color: #333;
 }
 
-.residential-page *,
-.residential-page *::before,
-.residential-page *::after {
-  box-sizing: border-box;
-}
-
-.residential-header {
+/* Heading */
+.residential-page h1 {
+  font-size: 2.6rem;
+  color: #00695c;
   text-align: center;
-  margin-bottom: 26px;
+  margin-bottom: 1.5rem;
+  position: relative;
 }
 
-.residential-header h1 {
-  color: #075b43;
-  font-size: clamp(2rem, 5vw, 2.8rem);
-  line-height: 1.2;
-  margin: 0;
-  font-weight: 750;
-}
-
-.residential-header h1::after {
+/* Yellow underline for heading */
+.residential-page h1::after {
   content: "";
   display: block;
-  width: 105px;
+  margin: 0.5rem auto 0;
+  width: 100px;
   height: 4px;
-  margin: 13px auto 12px;
-  border-radius: 10px;
-  background: #f5c928;
+  background-color: #ffd54f;
+  border-radius: 4px;
 }
 
-.residential-subtitle {
+.residential-page h2 {
+  color: #004d40;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 1.3rem;
+}
+
+.residential-page p {
+  color: #444;
+  font-size: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+/* Buttons */
+.residential-page button {
   display: inline-block;
-  margin: 0;
-  padding: 5px 22px;
-  border-radius: 8px;
-  background: #e7efd9;
-  color: #075b43;
-  font-size: 1.25rem;
-  font-weight: 700;
+  background: #fbe9a3;
+  color: black;
+  padding: 10px 20px;
+  border: none;
+  margin: 5px 0;
+  cursor: pointer;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: 0.25s ease;
 }
 
-.helpful-tip {
-  display: flex;
-  align-items: center;
-  gap: 17px;
-  margin: 25px 0 20px;
-  padding: 18px 22px;
-  background: #fff0a6;
-  border: 1px solid #e6bd27;
-  border-left: 6px solid #e4b91d;
-  border-radius: 12px;
-  box-shadow: 0 3px 10px rgba(69, 62, 20, 0.07);
+.residential-page button:hover {
+  background: #ffe680;
 }
 
-.tip-icon {
-  flex: 0 0 44px;
-  width: 44px;
-  height: 44px;
-  display: grid;
-  place-items: center;
-  border: 2px solid #806300;
-  border-radius: 50%;
-  color: #654f00;
-  font-size: 27px;
-  font-weight: 800;
-}
-
-.helpful-tip h2 {
-  margin: 0 0 3px;
-  color: #4e410b;
-  font-size: 1.15rem;
-}
-
-.helpful-tip p {
-  margin: 0;
-  color: #38331c;
-}
-
-.intro-text {
-  margin: 20px 4px 22px;
-  color: #3f4943;
-  font-size: 1.03rem;
-}
-
-.service-list {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-
-.service-card {
-  overflow: hidden;
-  background: #fffef8;
-  border: 1px solid #d5dfc5;
-  border-radius: 13px;
-  box-shadow: 0 3px 12px rgba(27, 67, 48, 0.07);
-}
-
-.service-card-heading {
-  display: flex;
-  align-items: center;
-  gap: 11px;
-  min-height: 57px;
-  padding: 12px 20px;
-  background: #086044;
-  color: #fff;
-}
-
-.service-number {
-  flex: 0 0 auto;
-  font-size: 1.25rem;
-  font-weight: 800;
-}
-
-.service-card-heading h2 {
-  margin: 0;
-  color: #fff;
-  font-size: 1.18rem;
-  line-height: 1.35;
-  font-weight: 700;
-}
-
-.service-card-content {
-  padding: 15px 20px 19px;
-}
-
-.service-card-content > p {
-  margin: 0 0 13px;
-  color: #3c463f;
-}
-
-.service-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.residential-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  min-height: 43px;
-  padding: 9px 17px;
-  border: 1px solid #e2b91d;
-  border-radius: 8px;
-  background: #ffdf59;
-  color: #29260f;
-  font-size: 0.96rem;
-  font-weight: 650;
+/* Notes */
+.note {
+  margin-top: 2rem;
+  color: #aa1c1c;
+  font-style: italic;
+  font-weight: bold;
   text-align: center;
-  text-decoration: none;
-  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.residential-link:hover {
-  background: #ffd32e;
-  color: #1f2e24;
-  transform: translateY(-1px);
-  box-shadow: 0 3px 8px rgba(100, 78, 0, 0.14);
+/* Transport buttons layout */
+.transport-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
 }
 
-.residential-link:focus-visible {
-  outline: 3px solid #075b43;
-  outline-offset: 3px;
+.button-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 0;
+  flex-wrap: wrap;
 }
 
-.external-mark {
-  font-size: 1.05rem;
-  line-height: 1;
+.label {
+  font-size: 1.15rem;
+  font-weight: bold;
+  color: #00695c;
+  min-width: 120px;
 }
 
-.disclaimer-note {
-  margin-top: 25px;
-  padding: 17px 20px;
-  border: 1px solid #e6bd83;
-  border-left: 5px solid #c96b37;
-  border-radius: 11px;
-  background: #fff1df;
-}
+/* ===========================
+   RESPONSIVE
+=========================== */
 
-.disclaimer-note h2 {
-  margin: 0 0 5px;
-  color: #a84624;
-  font-size: 1.08rem;
-}
-
-.disclaimer-note p {
-  margin: 0;
-  color: #493a30;
-}
-
-/* Tablet */
-@media (max-width: 768px) {
+/* Medium screens (tablets) */
+@media screen and (max-width: 868px) {
   .residential-page {
-    width: min(100% - 28px, 680px);
-    margin-top: 28px;
+    width: 94%;
+    padding: 0 10px;
   }
 
-  .service-card-heading {
-    padding: 12px 16px;
+  .residential-page h1 {
+    font-size: 2.3rem;
   }
 
-  .service-card-content {
-    padding: 14px 16px 17px;
+  .residential-page h2 {
+    font-size: 1.2rem;
   }
 
-  .residential-link {
-    flex: 1 1 175px;
+  .residential-page p {
+    font-size: 0.95rem;
+  }
+
+  .label {
+    font-size: 1.05rem;
+    min-width: 110px;
+  }
+
+  .button-row {
+    gap: 10px;
   }
 }
 
-/* Mobile */
-@media (max-width: 480px) {
+/* Small screens (mobiles) */
+@media screen and (max-width: 480px) {
   .residential-page {
-    width: calc(100% - 28px);
-    margin: 22px auto 38px;
-    font-size: 15px;
-  }
-
-  .residential-header {
-    margin-bottom: 20px;
-  }
-
-  .residential-header h1 {
-    font-size: 1.85rem;
-  }
-
-  .residential-subtitle {
-    padding: 5px 13px;
-    font-size: 1.05rem;
-  }
-
-  .helpful-tip {
-    align-items: flex-start;
-    gap: 12px;
-    padding: 14px;
-  }
-
-  .tip-icon {
-    flex-basis: 36px;
-    width: 36px;
-    height: 36px;
-    font-size: 22px;
-  }
-
-  .helpful-tip h2 {
-    font-size: 1.05rem;
-  }
-
-  .intro-text {
-    font-size: 0.96rem;
-  }
-
-  .service-list {
-    gap: 15px;
-  }
-
-  .service-card-heading {
-    min-height: 54px;
-    gap: 8px;
-    padding: 11px 13px;
-  }
-
-  .service-card-heading h2 {
-    font-size: 1.02rem;
-  }
-
-  .service-card-content {
-    padding: 13px;
-  }
-
-  .service-links {
-    display: flex;
-    flex-direction: column;
-    gap: 9px;
-  }
-
-  .residential-link {
     width: 100%;
-    min-height: 44px;
-    flex: auto;
-    padding: 10px 13px;
-    font-size: 0.94rem;
+    margin: 20px auto;
+    padding: 0 16px;
   }
 
-  .disclaimer-note {
-    padding: 14px;
+  .residential-page h1 {
+    font-size: 2rem;
   }
-}
 
-/* Respect reduced-motion settings */
-@media (prefers-reduced-motion: reduce) {
-  .residential-link {
-    transition: none;
+  .residential-page h2 {
+    font-size: 1.1rem;
+  }
+
+  .residential-page p {
+    font-size: 0.9rem;
+  }
+
+  .label {
+    font-size: 1rem;
+    min-width: unset;
+    width: 100%;
+  }
+
+  .transport-buttons {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .button-row {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .residential-page button {
+    padding: 9px 14px;
+    font-size: 0.9rem;
   }
 }
