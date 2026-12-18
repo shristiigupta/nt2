@@ -63,21 +63,21 @@ function ResidentialArrangements() {
             </header>
 
             {/* Disclaimer */}
-<aside className="disclaimer-note">
-    <p>
-        <span className="note">Note:</span> These services are external
-        and are <span className="note">NOT MANAGED</span> by Santulan
-        Holistic Solutions. Patients may choose the services as per
-        their requirements.
-    </p>
+            <aside className="disclaimer-note">
+                <p>
+                    <span className="note">Note:</span> These services are external
+                    and are <span className="note">NOT MANAGED</span> by Santulan
+                    Holistic Solutions. Patients may choose the services as per
+                    their requirements.
+                </p>
 
-    <p>
-        When searching for a room, hotel or food service, enter
-        <strong> "Sector 16A, Vasundhara, Ghaziabad" </strong>
-        in the app or website. This can help you find options closer
-        to our centre.
-    </p>
-</aside>
+                <p>
+                    When searching for a room, hotel or food service, enter
+                    <strong> "Sector 16A, Vasundhara, Ghaziabad" </strong>
+                    in the app or website. This can help you find options closer
+                    to our centre.
+                </p>
+            </aside>
 
             <p className="intro-text">
                 Patients coming from far locations may require accommodation,
@@ -202,7 +202,9 @@ function ResidentialArrangements() {
                         Nearby Transport / Commute Assistance
                     </LinkButton>
 
-                    <LinkButton href={mapsUrl("Metro stations and auto stands near Sector 16A, Vasundhara, Ghaziabad")}>
+                    <LinkButton
+                        href="https://www.google.com/maps/search/?api=1&query=Metro+stations+and+auto+stands+near+Santulan+Holistic+Solutions+and+Neurotherapy+Center%2C+2021+Sector+16A%2C+Vasundhara%2C+Ghaziabad"
+                    >
                         Metro &amp; Auto Info
                     </LinkButton>
 
@@ -213,20 +215,6 @@ function ResidentialArrangements() {
 
             </div>
 
-            {/* Helpful Tip */}
-            <section className="helpful-tip" aria-label="Helpful tip">
-                <div className="tip-icon" aria-hidden="true">i</div>
-
-                <div>
-                    <h2>Helpful Tip</h2>
-                    <p>
-                        When searching for a room, hotel or food service, enter
-                        <strong> "Sector 16A, Vasundhara, Ghaziabad" </strong>
-                        in the app or website. This can help you find options
-                        closer to our centre.
-                    </p>
-                </div>
-            </section>
 
         </main>
     );
